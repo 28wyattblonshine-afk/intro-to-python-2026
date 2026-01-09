@@ -1,0 +1,7 @@
+num1 = ("11")
+
+num2 = ("13")
+
+answer = (eval(num1) % eval(num2))
+
+print(answer)
